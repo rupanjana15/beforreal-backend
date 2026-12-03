@@ -11,7 +11,7 @@ A FastAPI-based sarcasm detection API using a fine-tuned BERT model to predict s
 
 ### 1. Download Model and Tokenizer
 
-Get `model.pt` and `tokenizer.pkl` from the [Releases](https://github.com/yourusername/sarcasm-detection-api/releases) section, and place them in the `src/` directory.
+Get `model.pt` and `tokenizer.pkl` from the [Releases](https://github.com/rupanjana15/beforreal-backend/releases) section, and place them in the `src/` directory.
 
 ### 2. Run Locally
 
