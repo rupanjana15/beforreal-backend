@@ -28,3 +28,9 @@ def test_invalid_input():
     assert response.status_code == 422, "Expected a 422 error for empty input"
     response = httpx.post(f"{BASE_URL}/predict", json={})
     assert response.status_code == 422, "Expected a 422 error for missing 'sentence'"
+
+
+def test_health_check():
+    response = httpx.get(f"{BASE_URL}/health")
+    assert response.status_code == 200
+    assert response.json() == {"status": "healthy"}

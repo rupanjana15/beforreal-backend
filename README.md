@@ -53,6 +53,8 @@ docker run -p 8000:8000 sarcasm-detection-api
 curl -X POST "http://localhost:8000/predict" -H "Content-Type: application/json" -d '{"sentence": "Your input here"}'
 ```
 
+**Health check:** `GET /health` returns `{"status": "healthy"}` once the model has loaded (useful for Docker/uptime probes).
+
 ## Testing
 
 ```bash
